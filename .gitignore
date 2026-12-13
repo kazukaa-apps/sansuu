@@ -1,0 +1,21 @@
+# 子どもの学習記録（書き出しファイル）は絶対に入れない
+sansuu-log-*.json
+*-export*.json
+exports/
+
+# 引き継ぎ書・設計メモは非公開リポジトリ（sansuu-docs）へ
+HANDOFF_*
+CLAUDE.md
+design_*.md
+IMPL_NOTES.md
+
+# 秘密の設定
+.env
+.env.*
+secrets*
+
+# 動画・スクショ・作業用
+*.mp4
+*.mov
+screenshots/
+node_modules/
